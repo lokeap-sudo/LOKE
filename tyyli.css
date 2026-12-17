@@ -148,3 +148,7 @@ h2{font-size:2rem;margin:14px 0 18px}h3{font-size:1.16rem}.steps li{padding-left
 @media(max-height:710px){.intro{position:static}}
 @media print{header,#filter,.btn,.route,.skip,#menu,.legal a{display:none!important}.intro{position:static}body{font:11pt/1.4 Arial}p,.label,.apply p,footer p,footer a,.apply .label,footer .label,.apply,footer{color:black}.apply,footer{background:white}.cols{display:block}.section{padding:15px 0}details>div{display:block!important}details,article,.steps li{break-inside:avoid}h2,h3{break-after:avoid}}
 .facts div{align-content:center}.facts small{grid-column:2;font-size:.81rem;color:#35547b}.facts div:first-child svg{grid-row:1/4}.start h1{font-size:min(4.62vw,64px)}@media(max-width:760px){.start h1{font-size:min(9vw,59px)}.facts small{font-size:.74rem;line-height:1.45}}
+@media(min-width:961px){#menu{display:none}}
+.selection{display:block;color:#344f6d;font-size:.92rem;margin-top:5px;line-height:1.45}
+@media(min-width:381px) and (max-width:510px){.facts div:nth-child(3) dd{max-width:11ch}.facts div:nth-child(3) dd,.facts div:nth-child(3) dt{grid-column:2}.facts div:nth-child(3) dd{font-size:.92rem}}
+@media(max-width:359px){.brand{font-size:.91rem}.brand svg{width:30px}.head #menu{font-size:.8rem}.facts small{font-size:.7rem}.start .btn{padding-inline:7px}.start .text{padding-inline:0}}

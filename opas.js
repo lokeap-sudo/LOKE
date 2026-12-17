@@ -13,10 +13,16 @@ document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)}
 document.addEventListener('focusin',e=>{if(!e.target.closest('header'))toggle(false)});
 if(byId('calc')){
  const first=byId('osa1'),second=byId('osa2');
+ for(const s of [first,second]){
+  const label=document.createElement('span');
+  label.className='selection';label.id=s.id+'-name';
+  s.after(label);s.setAttribute('aria-describedby',label.id);
+ }
  first.selectedIndex=0;second.selectedIndex=1;
  const money=n=>new Intl.NumberFormat('fi-FI').format(n)+' €';
  function refresh(){
   for(const [a,b] of [[first,second],[second,first]]){
+   byId(a.id+'-name').textContent=a.selectedOptions[0].textContent;
    for(const option of a.options)option.disabled=parseInt(option.value)===parseInt(b.value);
   }
   if(parseInt(first.value)===parseInt(second.value)){byId('sum').textContent='Valitse kaksi eri tutkinnon osaa.';return;}
